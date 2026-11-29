@@ -12,7 +12,7 @@
     "ansi-regex": "6.0.1",
     "axios": "0.24.0",
     "core-js": "3.20.1",
-    "fsevents": "2.3.2",
+    "fsevents": "2.3.3",
     "glob-parent": "5.1.2",
     "i": "0.3.7",
     "joi": "^17.5.0",
