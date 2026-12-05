@@ -37,7 +37,7 @@ inflection==0.3.1
 itypes==1.1.0
 Jinja2==2.11.3
 jmespath==0.10.0
-kombu==4.6.7
+kombu==4.6.11
 MarkupSafe==1.1.1
 mongoengine==0.23.1
 more-itertools==8.1.0
